@@ -31,3 +31,9 @@ If your client is <2.3.3, remove `tls-version-min 1.2` from your `/etc/openvpn/s
 **A:** This an issue on their side. See [issue #295](https://github.com/angristan/openvpn-install/issues/295).
 
 ---
+
+**Q:** DNS is not working on my Ubuntu client
+
+**A:** Make sure the `resolvconf` package is installed.
+
+---
