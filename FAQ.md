@@ -28,7 +28,7 @@ If your client is <2.3.3, remove `tls-version-min 1.2` from your `/etc/openvpn/s
 
 **Q:** IPv6 is not working on my Hetzner VM
 
-**A:** This an issue on their side. See [issue #295](https://github.com/angristan/openvpn-install/issues/295).
+**A:** This an issue on their side. See https://angristan.xyz/fix-ipv6-hetzner-cloud/
 
 ---
 
